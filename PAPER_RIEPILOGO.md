@@ -2,7 +2,7 @@
 
 Nessun ordine reale: simulazione con prezzi veri. Non e' un consiglio di investimento.
 
-Ultima candela chiusa: **2026-12-12** | Partenza: 2026-10-03 con 3000
+Ultima candela chiusa: **2026-12-13** | Partenza: 2026-10-03 con 3000
 
 | Voce | Valore |
 |---|---|
@@ -23,6 +23,7 @@ Nessun segnale.
 ## Ultimi 15 giorni
 | Giorno | Capitale | Eventi |
 |---|---|---|
+| 2026-12-13 | 2980.50 | - |
 | 2026-12-12 | 2980.50 | - |
 | 2026-12-11 | 2980.50 | - |
 | 2026-12-10 | 2980.50 | - |
@@ -37,7 +38,6 @@ Nessun segnale.
 | 2026-12-01 | 2980.50 | - |
 | 2026-11-30 | 2980.50 | - |
 | 2026-11-29 | 2980.50 | - |
-| 2026-11-28 | 2980.50 | - |
 
 ## Ultimi 20 trade chiusi
 | Chiuso | Moneta | Entrata | Uscita | P&L |
