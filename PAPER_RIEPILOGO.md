@@ -2,12 +2,12 @@
 
 Nessun ordine reale: simulazione con prezzi veri. Non e' un consiglio di investimento.
 
-Ultima candela chiusa: **2026-12-15** | Partenza: 2026-10-03 con 3000
+Ultima candela chiusa: **2026-12-16** | Partenza: 2026-10-03 con 3000
 
 | Voce | Valore |
 |---|---|
 | Capitale | **2980.50** (-0.6%) |
-| BTC tenuto fermo dalla partenza | -47.7% |
+| BTC tenuto fermo dalla partenza | -48.0% |
 | Drawdown massimo | 0.9% |
 | Trade chiusi | 1 |
 | Win rate | 0% |
@@ -23,6 +23,7 @@ Nessun segnale.
 ## Ultimi 15 giorni
 | Giorno | Capitale | Eventi |
 |---|---|---|
+| 2026-12-16 | 2980.50 | - |
 | 2026-12-15 | 2980.50 | - |
 | 2026-12-14 | 2980.50 | - |
 | 2026-12-13 | 2980.50 | - |
@@ -37,7 +38,6 @@ Nessun segnale.
 | 2026-12-04 | 2980.50 | - |
 | 2026-12-03 | 2980.50 | - |
 | 2026-12-02 | 2980.50 | - |
-| 2026-12-01 | 2980.50 | - |
 
 ## Ultimi 20 trade chiusi
 | Chiuso | Moneta | Entrata | Uscita | P&L |
